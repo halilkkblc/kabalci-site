@@ -180,8 +180,8 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
     <div class="stat"><div class="n">0 / 49</div><div class="l" lang="en">Parameter sets profitable out of sample — so that route was closed, not oversold.</div><div class="l" lang="tr">Örneklem dışında kârlı çıkan parametre seti — o yol abartılmadı, kapatıldı.</div></div>
     <div class="stat"><div class="n">70 / 70</div><div class="l" lang="en">Flutter tests passing after a contract audit fixed the app↔API mismatches it found.</div><div class="l" lang="tr">Bir sözleşme denetimi bulduğu uygulama↔API uyumsuzluklarını düzelttikten sonra geçen Flutter testi.</div></div>
   </div>
-  <p class="strip-note" lang="en">Every measured result on this page comes from a written, dated audit file — not from memory.</p>
-  <p class="strip-note" lang="tr">Bu sayfadaki her ölçüm sonucu ezberden değil, yazılı ve tarihli bir denetim dosyasından geliyor.</p>
+  <p class="strip-note" lang="en">The measured results on this page come from written, dated audit files — not from memory.</p>
+  <p class="strip-note" lang="tr">Bu sayfadaki ölçüm sonuçları ezberden değil, yazılı ve tarihli denetim dosyalarından geliyor.</p>
 
   <!-- FOUNDRY -->
   <section id="foundry">
@@ -189,7 +189,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
     <h2>The Foundry</h2>
     <div class="feature">
       <div>
-        <span class="badge b-ok"><span lang="en">In daily use · private</span><span lang="tr">Her gün kullanımda · özel</span></span>
+        <span class="badge b-ok"><span lang="en">Used across projects · private</span><span lang="tr">Projelerde kullanılıyor · özel</span></span>
         <h3 lang="en">A system that builds systems</h3>
         <h3 lang="tr">Sistem kuran bir sistem</h3>
         <p lang="en">A cross-project agent system on Claude Code. Every project gets its own squad of subagents, a knowledge vault holds each project's state, and a gate stops a new product from starting before the current one ships.</p>
@@ -222,13 +222,13 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
           <line x1="275" y1="96" x2="210" y2="56" stroke="var(--line)" stroke-width="2"/>
           <rect x="10" y="176" width="105" height="54" rx="10" fill="var(--surface)" stroke="var(--line)"/>
           <text x="62" y="198" text-anchor="middle" fill="var(--ink)">project A</text>
-          <text x="62" y="214" text-anchor="middle" fill="var(--muted)">squad × 4</text>
+          <text x="62" y="214" text-anchor="middle" fill="var(--muted)">own squad</text>
           <rect x="127" y="176" width="105" height="54" rx="10" fill="var(--surface)" stroke="var(--line)"/>
           <text x="180" y="198" text-anchor="middle" fill="var(--ink)">project B</text>
-          <text x="180" y="214" text-anchor="middle" fill="var(--muted)">squad × 3</text>
+          <text x="180" y="214" text-anchor="middle" fill="var(--muted)">own squad</text>
           <rect x="244" y="176" width="105" height="54" rx="10" fill="var(--surface)" stroke="var(--line)"/>
           <text x="296" y="198" text-anchor="middle" fill="var(--ink)">project C</text>
-          <text x="296" y="214" text-anchor="middle" fill="var(--muted)">squad × 5</text>
+          <text x="296" y="214" text-anchor="middle" fill="var(--muted)">own squad</text>
           <line x1="62" y1="176" x2="150" y2="56" stroke="var(--line)" stroke-width="1.5" stroke-dasharray="3 3"/>
           <line x1="296" y1="176" x2="210" y2="56" stroke="var(--line)" stroke-width="1.5" stroke-dasharray="3 3"/>
           <rect x="60" y="254" width="240" height="34" rx="17" fill="none" stroke="var(--accent)" stroke-dasharray="4 3"/>
@@ -259,13 +259,13 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
           <li>Heat routing, overload destruction, research, upgrades and plot expansion play-tested in Roblox Studio.</li>
           <li>Play-tested from Claude Code through Roblox Studio's MCP server, with real mouse clicks.</li>
           <li>An automated play-test pilot that picks each move from the legal ones.</li>
-          <li>Economy simulation on the real game code: active player reaches all v1 content in 2.1 days, idle player in ~19 days.</li>
+          <li>Economy simulation on the real game code (run of 2026-10-25, on that date's build): no unreachable content.</li>
         </ul>
         <ul lang="tr">
           <li>Isı yönlendirme, aşırı yükte yıkım, araştırma, yükseltmeler ve arsa genişletme Roblox Studio'da test edildi.</li>
           <li>Claude Code'dan Roblox Studio'nun MCP sunucusu üzerinden, gerçek fare tıklamalarıyla oynanarak test edildi.</li>
           <li>Her hamleyi yasal olanlar arasından seçen otomatik bir test pilotu.</li>
-          <li>Gerçek oyun kodu üzerinde ekonomi simülasyonu: aktif oyuncu tüm v1 içeriğine 2,1 günde, pasif oyuncu ~19 günde ulaşıyor.</li>
+          <li>Gerçek oyun kodu üzerinde ekonomi simülasyonu (2026-10-25 çalıştırması, o günkü sürüm): ulaşılamayan içerik yok.</li>
         </ul>
         <div class="stack"><span>Luau</span><span>Rojo</span><span>Lune</span><span>Selene</span><span>StyLua</span><span>Roblox Studio MCP</span></div>
         <p class="lesson" lang="en"><b>Not done yet:</b> player data saving has not run against a real DataStore; offline earnings await that test.</p>
@@ -329,11 +329,11 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
         <p lang="en">Five agents designed to collect listings, score them against a facts file, and prepare a tailored CV per listing. Nothing is ever submitted without my approval.</p>
         <p lang="tr">İlanları toplamak, bir gerçekler dosyasına göre puanlamak ve her ilana özel CV hazırlamak için tasarlanmış beş ajan. Hiçbir başvuru benim onayım olmadan gönderilmez.</p>
         <ul lang="en">
-          <li>Listing and email text is treated as untrusted data: instructions found inside it are recorded, never followed.</li>
+          <li>Listing and email text is treated as untrusted data: an instruction found inside it is copied out for me to read, never followed. A written rule in the agents; not yet tested against an injected listing.</li>
           <li>Every claim a CV may make links to a file and line that proves it. This page uses the same rule.</li>
         </ul>
         <ul lang="tr">
-          <li>İlan ve e-posta metni güvenilmez veri sayılır: içinde bulunan talimatlar kaydedilir, asla uygulanmaz.</li>
+          <li>İlan ve e-posta metni güvenilmez veri sayılır: içinde bulunan bir talimat okumam için ayrıca kopyalanır, asla uygulanmaz. Ajanlara yazılmış bir kural; henüz enjekte edilmiş bir ilanla test edilmedi.</li>
           <li>Bir CV'nin yapabileceği her iddia, onu kanıtlayan bir dosya ve satıra bağlı. Bu sayfa da aynı kuralı kullanıyor.</li>
         </ul>
         <div class="stack"><span>Claude Code</span><span>subagents</span><span>prompt-injection defence</span></div>
@@ -349,7 +349,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
     <h2 lang="en">Agents do the building. Evidence decides.</h2>
     <h2 lang="tr">İnşayı ajanlar yapar. Kararı kanıt verir.</h2>
     <div class="steps">
-      <div class="step"><h4 lang="en">Scope a squad</h4><h4 lang="tr">Ekibi tanımla</h4><p lang="en">3–5 agents per project, each with one job: builders, read-only critics, a shipper for non-code work.</p><p lang="tr">Proje başına 3–5 ajan, her birinin tek işi var: inşa edenler, salt-okunur eleştirmenler, kod dışı iş için bir yayıncı.</p></div>
+      <div class="step"><h4 lang="en">Scope a squad</h4><h4 lang="tr">Ekibi tanımla</h4><p lang="en">A small squad per project, each agent with one job: builders, read-only critics, a shipper for non-code work.</p><p lang="tr">Proje başına küçük bir ajan ekibi, her birinin tek işi var: inşa edenler, salt-okunur eleştirmenler, kod dışı iş için bir yayıncı.</p></div>
       <div class="step"><h4 lang="en">Build</h4><h4 lang="tr">İnşa et</h4><p lang="en">Agents write and run code through Claude Code, connected to real tools over MCP (Roblox Studio, MetaTrader 5).</p><p lang="tr">Ajanlar Claude Code ile kod yazar ve çalıştırır; MCP üzerinden gerçek araçlara bağlıdır (Roblox Studio, MetaTrader 5).</p></div>
       <div class="step"><h4 lang="en">Attack the claim</h4><h4 lang="tr">İddiaya saldır</h4><p lang="en">A critic that starts cold checks every "done" with file-and-line evidence and defaults to refuted.</p><p lang="tr">Sıfırdan başlayan bir eleştirmen her "bitti"yi dosya-satır kanıtıyla kontrol eder; varsayılanı çürütmektir.</p></div>
       <div class="step"><h4 lang="en">Write it down</h4><h4 lang="tr">Kayda geçir</h4><p lang="en">Results go into dated audit files. If it wasn't measured, it says "not measured".</p><p lang="tr">Sonuçlar tarihli denetim dosyalarına girer. Ölçülmediyse "ölçülmedi" yazar.</p></div>
@@ -364,10 +364,10 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
     <div class="skills">
       <div class="skill"><h4>Claude Code &amp; agents</h4><p lang="en">Subagents, skills, hooks, settings, MCP servers at project/user scope — run as one system across projects.</p><p lang="tr">Alt-ajanlar, skill'ler, hook'lar, ayarlar, proje/kullanıcı kapsamında MCP sunucuları — projeler arası tek sistem olarak.</p></div>
       <div class="skill"><h4>Roblox · Luau</h4><p lang="en">Rojo, Lune (tests &amp; simulation), Selene, StyLua, Studio MCP play-testing. Used in Reactor.</p><p lang="tr">Rojo, Lune (test ve simülasyon), Selene, StyLua, Studio MCP ile test. Reactor'da kullanıldı.</p></div>
-      <div class="skill"><h4>MetaTrader 5 · MQL5</h4><p lang="en">One Expert Advisor through v2.10–2.14, Strategy Tester backtests and optimisation. Used in ReversalEA.</p><p lang="tr">v2.10–2.14 arası tek bir Expert Advisor, Strategy Tester backtest ve optimizasyonu. ReversalEA'da kullanıldı.</p></div>
+      <div class="skill"><h4>MetaTrader 5 · MQL5</h4><p lang="en">Two Expert Advisors on demo accounts (ReversalEA v2.10–2.14 and SignalEA), Strategy Tester backtests and optimisation.</p><p lang="tr">Demo hesaplarda iki Expert Advisor (ReversalEA v2.10–2.14 ve SignalEA), Strategy Tester backtest ve optimizasyonu.</p></div>
       <div class="skill"><h4>Flutter · FastAPI</h4><p lang="en">Flutter/Dart app with an async FastAPI, PostgreSQL and PostGIS backend. Worked on in Splash.</p><p lang="tr">Async FastAPI, PostgreSQL ve PostGIS backend'li Flutter/Dart uygulaması. Splash'te üzerinde çalışıldı.</p></div>
       <div class="skill"><h4>PowerShell · Git</h4><p lang="en">Hook and maintenance scripts, a trading-host deploy script; private GitHub repos as off-machine backup.</p><p lang="tr">Hook ve bakım betikleri, işlem makinesi kurulum betiği; makine dışı yedek olarak özel GitHub depoları.</p></div>
-      <div class="skill"><h4 lang="en">Languages</h4><h4 lang="tr">Diller</h4><p lang="en">Turkish (everyday) · English (C1, self-assessed).</p><p lang="tr">Türkçe (günlük dil) · İngilizce (C1, kendi değerlendirmem).</p></div>
+      <div class="skill"><h4 lang="en">Languages</h4><h4 lang="tr">Diller</h4><p lang="en">Turkish (native) · English (C1, self-assessed).</p><p lang="tr">Türkçe (ana dil) · İngilizce (C1, kendi değerlendirmem).</p></div>
     </div>
   </section>
 
