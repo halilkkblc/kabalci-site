@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Halil Kabalcı — AI-assisted software builder</title>
-<meta name="description" content="Halil Kabalcı builds software with Claude Code agent teams and measures the result. Portfolio: The Foundry, Reactor, ReversalEA, Splash.">
+<meta name="description" content="Halil Kabalcı builds software with AI agent teams on Claude Code. Projects: The Foundry, Reactor, trading bots, job_research.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23161412'/%3E%3Ctext x='32' y='45' font-family='Georgia,serif' font-size='38' font-weight='700' text-anchor='middle' fill='%23ff6a1a'%3EK%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -163,76 +163,54 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
   <!-- HERO -->
   <div class="hero">
     <div class="eyebrow"><span lang="en">Halil Kabalcı · Turkey · open to remote &amp; on-site</span><span lang="tr">Halil Kabalcı · Türkiye · uzaktan ve ofiste çalışmaya açık</span></div>
-    <h1 lang="en">I build software with AI agent teams — and <em>measure</em> what they ship.</h1>
-    <h1 lang="tr">Yazılımı yapay zekâ ajan ekipleriyle inşa ediyorum — ve sonucu <em>ölçüyorum</em>.</h1>
-    <p class="lead" lang="en">I design and run <strong>Claude Code</strong> agent systems: each project gets its own squad of specialised agents, a cold-start critic that attacks every "done", and a knowledge base that records what was actually measured. Everything below was built that way, and I say so up front.</p>
-    <p class="lead" lang="tr"><strong>Claude Code</strong> üzerinde ajan sistemleri tasarlayıp çalıştırıyorum: her projenin kendi uzman ajan ekibi, her "bitti" iddiasına saldıran bağımsız bir eleştirmen ajanı ve gerçekte neyin ölçüldüğünü kaydeden bir bilgi tabanı var. Aşağıdaki her şey bu şekilde yapıldı ve bunu baştan söylüyorum.</p>
+    <h1 lang="en">I build software with <em>AI agent teams</em>.</h1>
+    <h1 lang="tr">Yazılımı <em>yapay zekâ ajan ekipleriyle</em> geliştiriyorum.</h1>
+    <p class="lead" lang="en">I design agent systems on <strong>Claude Code</strong>. AI agents write the code; I plan the work, direct it and check the results. That is how I build games, trading tools and automation.</p>
+    <p class="lead" lang="tr"><strong>Claude Code</strong> üzerinde ajan sistemleri tasarlıyorum. Kodu yapay zekâ ajanları yazıyor; işi ben planlıyor, yönetiyor ve sonuçları kontrol ediyorum. Oyunları, alım-satım araçlarını ve otomasyonları bu şekilde geliştiriyorum.</p>
     <div class="cta">
       <a class="btn primary" href="#projects"><span lang="en">See the work</span><span lang="tr">İşleri gör</span> →</a>
       <a class="btn" href="https://github.com/halilkkblc" target="_blank" rel="noopener">GitHub ↗</a>
     </div>
   </div>
 
-  <!-- MEASURED STRIP -->
-  <div class="strip">
-    <div class="stat"><div class="n">26%</div><div class="l" lang="en">Measured ship-readiness of a mobile app I had guessed at 65% — so I archived it instead of pretending.</div><div class="l" lang="tr">Benim %65 sandığım bir mobil uygulamanın ölçülen yayına hazırlığı — ben de rol yapmak yerine arşivledim.</div></div>
-    <div class="stat"><div class="n">10×</div><div class="l" lang="en">Unit bug found in a trading bot's stop-loss math from demo trade data, then fixed.</div><div class="l" lang="tr">Bir trade botunun stop-loss hesabında demo işlem verisinden bulunup düzeltilen birim hatası.</div></div>
-    <div class="stat"><div class="n">0 / 49</div><div class="l" lang="en">Parameter sets profitable out of sample — so that route was closed, not oversold.</div><div class="l" lang="tr">Örneklem dışında kârlı çıkan parametre seti — o yol abartılmadı, kapatıldı.</div></div>
-    <div class="stat"><div class="n">70 / 70</div><div class="l" lang="en">Flutter tests passing after a contract audit fixed the app↔API mismatches it found.</div><div class="l" lang="tr">Bir sözleşme denetimi bulduğu uygulama↔API uyumsuzluklarını düzelttikten sonra geçen Flutter testi.</div></div>
-  </div>
-  <p class="strip-note" lang="en">The measured results on this page come from written, dated audit files — not from memory.</p>
-  <p class="strip-note" lang="tr">Bu sayfadaki ölçüm sonuçları ezberden değil, yazılı ve tarihli denetim dosyalarından geliyor.</p>
-
   <!-- FOUNDRY -->
   <section id="foundry">
-    <div class="eyebrow"><span lang="en">Featured · infrastructure</span><span lang="tr">Öne çıkan · altyapı</span></div>
+    <div class="eyebrow"><span lang="en">Featured</span><span lang="tr">Öne çıkan</span></div>
     <h2>The Foundry</h2>
     <div class="feature">
       <div>
-        <span class="badge b-ok"><span lang="en">Used across projects · private</span><span lang="tr">Projelerde kullanılıyor · özel</span></span>
+        <span class="badge b-ok"><span lang="en">In use · private</span><span lang="tr">Kullanımda · özel</span></span>
         <h3 lang="en">A system that builds systems</h3>
         <h3 lang="tr">Sistem kuran bir sistem</h3>
-        <p lang="en">A cross-project agent system on Claude Code. Every project gets its own squad of subagents, a knowledge vault holds each project's state, and a gate stops a new product from starting before the current one ships.</p>
-        <p lang="tr">Claude Code üzerinde, projeler arası çalışan bir ajan sistemi. Her projenin kendi alt-ajan ekibi var, her projenin durumu bir bilgi kasasında tutuluyor ve bir kapı, mevcut ürün yayınlanmadan yenisinin başlamasını engelliyor.</p>
-        <ul class="ticks">
-          <li lang="en">Agents never message each other: each one starts cold, and the system stays in sync through shared files and deterministic checks.</li>
-          <li lang="tr">Ajanlar birbirine mesaj atmaz: her biri sıfırdan başlar; sistem ortak dosyalar ve deterministik kontrollerle senkron kalır.</li>
-          <li lang="en">Core agents in every project: a critic that defaults to "refuted", and a user proxy that walks the product as a stranger.</li>
-          <li lang="tr">Her projede çekirdek ajanlar: varsayılanı "çürütüldü" olan bir eleştirmen ve ürünü yabancı bir kullanıcı gibi gezen bir temsilci.</li>
-          <li lang="en">System agents that check every path and cross-reference still resolves, and run the hook scripts against adversarial inputs.</li>
-          <li lang="tr">Her yolun ve çapraz referansın hâlâ çözüldüğünü denetleyen, hook betiklerini kötü niyetli girdilerle çalıştıran sistem ajanları.</li>
-          <li lang="en">PowerShell hooks: a session brief at start-up and a secret sentinel before tool use. Runtime config is mirrored into the vault and restorable.</li>
-          <li lang="tr">PowerShell hook'ları: açılışta oturum özeti ve araç kullanımından önce gizli-bilgi nöbetçisi. Çalışma ayarları kasaya yansıtılır ve geri yüklenebilir.</li>
-        </ul>
-        <div class="stack"><span>Claude Code</span><span>subagents</span><span>skills</span><span>hooks</span><span>MCP</span><span>PowerShell</span><span>Obsidian</span><span>Git</span></div>
+        <p lang="en">My own multi-agent setup on Claude Code, and the base of every project below. Each project gets its own small team of agents, a shared knowledge base keeps track of where everything stands, and a critic agent checks the work before anything is called done.</p>
+        <p lang="tr">Claude Code üzerinde kurduğum çoklu ajan sistemi; aşağıdaki tüm projelerin temeli. Her projenin kendi küçük ajan ekibi var, ortak bir bilgi tabanı her şeyin durumunu tutuyor ve bir iş "bitti" sayılmadan önce bir eleştirmen ajan onu kontrol ediyor.</p>
+        <div class="stack"><span>Claude Code</span><span>subagents</span><span>skills</span><span>hooks</span><span>MCP</span></div>
       </div>
       <div class="diagram" aria-hidden="true">
-        <svg viewBox="0 0 360 300" font-family="JetBrains Mono, monospace" font-size="11">
+        <svg viewBox="0 0 360 240" font-family="JetBrains Mono, monospace" font-size="11">
           <rect x="90" y="10" width="180" height="46" rx="10" fill="var(--accent-soft)" stroke="var(--accent)"/>
-          <text x="180" y="30" text-anchor="middle" fill="var(--ink)" font-weight="600">BRAIN (vault)</text>
-          <text x="180" y="46" text-anchor="middle" fill="var(--muted)">state · audits · decisions</text>
+          <text x="180" y="30" text-anchor="middle" fill="var(--ink)" font-weight="600">knowledge base</text>
+          <text x="180" y="46" text-anchor="middle" fill="var(--muted)">where every project stands</text>
           <rect x="10" y="96" width="150" height="40" rx="10" fill="var(--surface)" stroke="var(--line)"/>
           <text x="85" y="114" text-anchor="middle" fill="var(--ink)">critic</text>
-          <text x="85" y="128" text-anchor="middle" fill="var(--muted)">defaults to REFUTED</text>
+          <text x="85" y="128" text-anchor="middle" fill="var(--muted)">checks the work</text>
           <rect x="200" y="96" width="150" height="40" rx="10" fill="var(--surface)" stroke="var(--line)"/>
           <text x="275" y="114" text-anchor="middle" fill="var(--ink)">user proxy</text>
-          <text x="275" y="128" text-anchor="middle" fill="var(--muted)">walks it as a stranger</text>
+          <text x="275" y="128" text-anchor="middle" fill="var(--muted)">tries it as a user</text>
           <line x1="180" y1="56" x2="180" y2="176" stroke="var(--line)" stroke-width="2"/>
           <line x1="85" y1="96" x2="150" y2="56" stroke="var(--line)" stroke-width="2"/>
           <line x1="275" y1="96" x2="210" y2="56" stroke="var(--line)" stroke-width="2"/>
           <rect x="10" y="176" width="105" height="54" rx="10" fill="var(--surface)" stroke="var(--line)"/>
           <text x="62" y="198" text-anchor="middle" fill="var(--ink)">project A</text>
-          <text x="62" y="214" text-anchor="middle" fill="var(--muted)">own squad</text>
+          <text x="62" y="214" text-anchor="middle" fill="var(--muted)">own team</text>
           <rect x="127" y="176" width="105" height="54" rx="10" fill="var(--surface)" stroke="var(--line)"/>
           <text x="180" y="198" text-anchor="middle" fill="var(--ink)">project B</text>
-          <text x="180" y="214" text-anchor="middle" fill="var(--muted)">own squad</text>
+          <text x="180" y="214" text-anchor="middle" fill="var(--muted)">own team</text>
           <rect x="244" y="176" width="105" height="54" rx="10" fill="var(--surface)" stroke="var(--line)"/>
           <text x="296" y="198" text-anchor="middle" fill="var(--ink)">project C</text>
-          <text x="296" y="214" text-anchor="middle" fill="var(--muted)">own squad</text>
+          <text x="296" y="214" text-anchor="middle" fill="var(--muted)">own team</text>
           <line x1="62" y1="176" x2="150" y2="56" stroke="var(--line)" stroke-width="1.5" stroke-dasharray="3 3"/>
           <line x1="296" y1="176" x2="210" y2="56" stroke="var(--line)" stroke-width="1.5" stroke-dasharray="3 3"/>
-          <rect x="60" y="254" width="240" height="34" rx="17" fill="none" stroke="var(--accent)" stroke-dasharray="4 3"/>
-          <text x="180" y="275" text-anchor="middle" fill="var(--accent)" font-weight="600">gate: one active product</text>
         </svg>
       </div>
     </div>
@@ -241,104 +219,48 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
   <!-- PROJECTS -->
   <section id="projects">
     <div class="eyebrow"><span lang="en">Projects</span><span lang="tr">Projeler</span></div>
-    <h2 lang="en">What I've built, with its real status</h2>
-    <h2 lang="tr">Yaptıklarım, gerçek durumlarıyla</h2>
-    <p class="sub" lang="en">No status is rounded up. "In development" means in development.</p>
-    <p class="sub" lang="tr">Hiçbir durum yukarı yuvarlanmadı. "Geliştiriliyor" gerçekten geliştiriliyor demek.</p>
+    <h2 lang="en">What I work on</h2>
+    <h2 lang="tr">Üzerinde çalıştıklarım</h2>
 
     <div class="grid">
-      <!-- Reactor -->
       <article class="card">
-        <span class="badge b-dev"><span lang="en">In development · not published</span><span lang="tr">Geliştiriliyor · yayınlanmadı</span></span>
+        <span class="badge b-dev"><span lang="en">In development</span><span lang="tr">Geliştiriliyor</span></span>
         <h3>Reactor</h3>
         <div class="kind" lang="en">Roblox idle / tycoon game · Luau</div>
         <div class="kind" lang="tr">Roblox idle / tycoon oyunu · Luau</div>
-        <p lang="en">Place buildings on a grid, route heat to adjacent generators, produce and sell energy, research upgrades, expand the plot.</p>
-        <p lang="tr">Izgaraya binalar yerleştir, ısıyı komşu jeneratörlere yönlendir, enerji üret ve sat, yükseltme araştır, arsayı büyüt.</p>
-        <ul lang="en">
-          <li>Heat routing, overload destruction, research, upgrades and plot expansion play-tested in Roblox Studio.</li>
-          <li>Play-tested from Claude Code through Roblox Studio's MCP server, with real mouse clicks.</li>
-          <li>An automated play-test pilot that picks each move from the legal ones.</li>
-          <li>Economy simulation on the real game code (run of 2026-10-25, on that date's build): no unreachable content.</li>
-        </ul>
-        <ul lang="tr">
-          <li>Isı yönlendirme, aşırı yükte yıkım, araştırma, yükseltmeler ve arsa genişletme Roblox Studio'da test edildi.</li>
-          <li>Claude Code'dan Roblox Studio'nun MCP sunucusu üzerinden, gerçek fare tıklamalarıyla oynanarak test edildi.</li>
-          <li>Her hamleyi yasal olanlar arasından seçen otomatik bir test pilotu.</li>
-          <li>Gerçek oyun kodu üzerinde ekonomi simülasyonu (2026-10-25 çalıştırması, o günkü sürüm): ulaşılamayan içerik yok.</li>
-        </ul>
-        <div class="stack"><span>Luau</span><span>Rojo</span><span>Lune</span><span>Selene</span><span>StyLua</span><span>Roblox Studio MCP</span></div>
-        <p class="lesson" lang="en"><b>Not done yet:</b> player data saving has not run against a real DataStore; offline earnings await that test.</p>
-        <p class="lesson" lang="tr"><b>Henüz bitmedi:</b> oyuncu verisi kaydı gerçek bir DataStore'a karşı çalıştırılmadı; çevrimdışı kazanç bu testi bekliyor.</p>
+        <p lang="en">Place buildings, produce and sell energy, research upgrades and grow. Play-tested in Roblox Studio straight from Claude Code.</p>
+        <p lang="tr">Bina yerleştir, enerji üret ve sat, yükseltme araştır ve büyü. Doğrudan Claude Code'dan Roblox Studio'da test ediliyor.</p>
+        <div class="stack"><span>Luau</span><span>Rojo</span><span>Lune</span><span>Roblox Studio</span></div>
       </article>
 
-      <!-- ReversalEA -->
       <article class="card">
-        <span class="badge b-bad"><span lang="en">Demo accounts only · net negative</span><span lang="tr">Sadece demo hesap · net zararda</span></span>
-        <h3>ReversalEA</h3>
-        <div class="kind" lang="en">MetaTrader 5 Expert Advisor · MQL5 · XAUUSD</div>
-        <div class="kind" lang="tr">MetaTrader 5 Expert Advisor · MQL5 · XAUUSD</div>
-        <p lang="en">A trading bot I treat as a measurement exercise. One position at a time, fixed USD profit target and loss limit, direction flips after a loss.</p>
-        <p lang="tr">Bir ölçüm egzersizi olarak ele aldığım bir trade botu. Aynı anda tek pozisyon, sabit USD kâr hedefi ve zarar limiti, zarardan sonra yön değiştirir.</p>
-        <ul lang="en">
-          <li>Trade-history analysis: 94.5% of one week's loss came from server hours 22–02 → hour and spread gates added.</li>
-          <li>Found and fixed a 10× unit error that made the backstop stop-loss ten times wider than designed.</li>
-          <li>Backtest on real ticks and a 49-combination optimisation, run through MT5's MCP server. 0 of 49 profitable out of sample.</li>
-          <li>Two-host setup: a 24/7 trading host and a read-only analysis host. The AI never calls trade tools.</li>
-        </ul>
-        <ul lang="tr">
-          <li>İşlem geçmişi analizi: bir haftalık zararın %94,5'i sunucu saati 22–02 arasından geldi → saat ve spread kapıları eklendi.</li>
-          <li>Yedek stop-loss'u tasarlanandan on kat geniş yapan 10× birim hatası bulundu ve düzeltildi.</li>
-          <li>Gerçek tick verisiyle backtest ve 49 kombinasyonlu optimizasyon, MT5'in MCP sunucusu üzerinden. Örneklem dışında 49'dan 0'ı kârlı.</li>
-          <li>İki makineli kurulum: 7/24 işlem makinesi ve salt-okunur analiz makinesi. Yapay zekâ işlem araçlarını asla çağırmaz.</li>
-        </ul>
-        <div class="stack"><span>MQL5</span><span>MT5 Strategy Tester</span><span>MT5 MCP</span><span>PowerShell</span></div>
-        <p class="lesson" lang="en"><b>Lesson:</b> a bot without a measured edge is not a product. I report the losses instead of hiding them.</p>
-        <p class="lesson" lang="tr"><b>Ders:</b> ölçülmüş bir avantajı olmayan bot ürün değildir. Zararları saklamak yerine raporluyorum.</p>
+        <span class="badge b-dev"><span lang="en">Demo accounts</span><span lang="tr">Demo hesaplar</span></span>
+        <h3 lang="en">Trading bots</h3>
+        <h3 lang="tr">Alım-satım botları</h3>
+        <div class="kind">MetaTrader 5 · MQL5</div>
+        <p lang="en">Two Expert Advisors, tested on demo accounts and in the Strategy Tester. One takes its signals from LLM models through a Python process.</p>
+        <p lang="tr">Demo hesaplarda ve Strategy Tester'da test edilen iki Expert Advisor. Biri sinyallerini bir Python süreci üzerinden LLM modellerinden alıyor.</p>
+        <div class="stack"><span>MQL5</span><span>Strategy Tester</span><span>Python</span></div>
       </article>
 
-      <!-- Splash -->
       <article class="card">
-        <span class="badge b-warn"><span lang="en">Archived at 26% · never published</span><span lang="tr">%26'da arşivlendi · yayınlanmadı</span></span>
-        <h3>Splash</h3>
-        <div class="kind" lang="en">Community app for stand-up paddle boarders · Flutter + FastAPI</div>
-        <div class="kind" lang="tr">SUP (kürek sörfü) topluluk uygulaması · Flutter + FastAPI</div>
-        <p lang="en">A Flutter app with an async FastAPI backend, PostgreSQL + PostGIS and a React admin panel. I worked on hardening it.</p>
-        <p lang="tr">Async FastAPI backend, PostgreSQL + PostGIS ve React admin paneli olan bir Flutter uygulaması. Sağlamlaştırılması üzerinde çalıştım.</p>
-        <ul lang="en">
-          <li>Closed three security defects: a cross-account leak through a response cache, arbitrary file delete/write, and a logout that kept the token valid.</li>
-          <li>Contract audit across 212 app API calls and 133 server routes; fixed the shape mismatches and broken navigation.</li>
-          <li>After the fixes: <span class="mono">flutter test</span> 70/70, backend 36 tests passing, release APK building.</li>
-        </ul>
-        <ul lang="tr">
-          <li>Üç güvenlik açığı kapatıldı: yanıt önbelleği üzerinden hesaplar arası veri sızıntısı, keyfi dosya silme/yazma ve token'ı geçersiz kılmayan çıkış.</li>
-          <li>212 uygulama API çağrısı ve 133 sunucu rotası üzerinde sözleşme denetimi; şekil uyumsuzlukları ve bozuk yönlendirmeler düzeltildi.</li>
-          <li>Düzeltmelerden sonra: <span class="mono">flutter test</span> 70/70, backend'de 36 test geçti, release APK derleniyor.</li>
-        </ul>
-        <div class="stack"><span>Flutter</span><span>Dart</span><span>FastAPI</span><span>PostgreSQL</span><span>PostGIS</span></div>
-        <p class="lesson" lang="en"><b>Lesson:</b> the code looked nearly finished, but store accounts, signing and legal work were the real remaining effort. I now plan non-code work as real work.</p>
-        <p class="lesson" lang="tr"><b>Ders:</b> kod neredeyse bitmiş görünüyordu ama asıl kalan iş mağaza hesapları, imzalama ve yasal evraktı. Artık kod dışı işi de gerçek iş olarak planlıyorum.</p>
-      </article>
-
-      <!-- job_research -->
-      <article class="card">
-        <span class="badge b-dev"><span lang="en">In development · not run yet</span><span lang="tr">Geliştiriliyor · henüz çalıştırılmadı</span></span>
+        <span class="badge b-dev"><span lang="en">In development</span><span lang="tr">Geliştiriliyor</span></span>
         <h3>job_research</h3>
-        <div class="kind" lang="en">Personal job-search automation · Claude Code agents</div>
-        <div class="kind" lang="tr">Kişisel iş arama otomasyonu · Claude Code ajanları</div>
-        <p lang="en">Five agents designed to collect listings, score them against a facts file, and prepare a tailored CV per listing. Nothing is ever submitted without my approval.</p>
-        <p lang="tr">İlanları toplamak, bir gerçekler dosyasına göre puanlamak ve her ilana özel CV hazırlamak için tasarlanmış beş ajan. Hiçbir başvuru benim onayım olmadan gönderilmez.</p>
-        <ul lang="en">
-          <li>Listing and email text is treated as untrusted data: an instruction found inside it is copied out for me to read, never followed. A written rule in the agents; not yet tested against an injected listing.</li>
-          <li>Every claim a CV may make links to a file and line that proves it. This page uses the same rule.</li>
-        </ul>
-        <ul lang="tr">
-          <li>İlan ve e-posta metni güvenilmez veri sayılır: içinde bulunan bir talimat okumam için ayrıca kopyalanır, asla uygulanmaz. Ajanlara yazılmış bir kural; henüz enjekte edilmiş bir ilanla test edilmedi.</li>
-          <li>Bir CV'nin yapabileceği her iddia, onu kanıtlayan bir dosya ve satıra bağlı. Bu sayfa da aynı kuralı kullanıyor.</li>
-        </ul>
-        <div class="stack"><span>Claude Code</span><span>subagents</span><span>prompt-injection defence</span></div>
-        <p class="lesson" lang="en"><b>Not done yet:</b> the agents are defined; the first full run is ahead.</p>
-        <p class="lesson" lang="tr"><b>Henüz bitmedi:</b> ajanlar tanımlandı; ilk tam çalıştırma önümüzde.</p>
+        <div class="kind" lang="en">Job-search assistant · Claude Code agents</div>
+        <div class="kind" lang="tr">İş arama asistanı · Claude Code ajanları</div>
+        <p lang="en">Agents that find job listings, prepare a tailored application for each, and send only what I approve.</p>
+        <p lang="tr">İş ilanlarını bulan, her biri için özel bir başvuru hazırlayan ve yalnızca benim onayladıklarımı gönderen ajanlar.</p>
+        <div class="stack"><span>Claude Code</span><span>subagents</span></div>
+      </article>
+
+      <article class="card">
+        <span class="badge b-warn"><span lang="en">Archived</span><span lang="tr">Arşivlendi</span></span>
+        <h3>Splash</h3>
+        <div class="kind" lang="en">Community app for stand-up paddle boarders</div>
+        <div class="kind" lang="tr">SUP (kürek sörfü) topluluk uygulaması</div>
+        <p lang="en">A Flutter app with a FastAPI backend. I worked on its security fixes and on getting the Android build ready.</p>
+        <p lang="tr">FastAPI arka uçlu bir Flutter uygulaması. Güvenlik düzeltmeleri ve Android derlemesinin hazırlanması üzerinde çalıştım.</p>
+        <div class="stack"><span>Flutter</span><span>FastAPI</span><span>PostgreSQL</span></div>
       </article>
     </div>
   </section>
@@ -346,50 +268,48 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
   <!-- HOW I WORK -->
   <section id="how">
     <div class="eyebrow"><span lang="en">How I work</span><span lang="tr">Nasıl çalışırım</span></div>
-    <h2 lang="en">Agents do the building. Evidence decides.</h2>
-    <h2 lang="tr">İnşayı ajanlar yapar. Kararı kanıt verir.</h2>
+    <h2 lang="en">Agents build. I direct and check.</h2>
+    <h2 lang="tr">Ajanlar geliştirir. Ben yönetir ve kontrol ederim.</h2>
     <div class="steps">
-      <div class="step"><h4 lang="en">Scope a squad</h4><h4 lang="tr">Ekibi tanımla</h4><p lang="en">A small squad per project, each agent with one job: builders, read-only critics, a shipper for non-code work.</p><p lang="tr">Proje başına küçük bir ajan ekibi, her birinin tek işi var: inşa edenler, salt-okunur eleştirmenler, kod dışı iş için bir yayıncı.</p></div>
-      <div class="step"><h4 lang="en">Build</h4><h4 lang="tr">İnşa et</h4><p lang="en">Agents write and run code through Claude Code, connected to real tools over MCP (Roblox Studio, MetaTrader 5).</p><p lang="tr">Ajanlar Claude Code ile kod yazar ve çalıştırır; MCP üzerinden gerçek araçlara bağlıdır (Roblox Studio, MetaTrader 5).</p></div>
-      <div class="step"><h4 lang="en">Attack the claim</h4><h4 lang="tr">İddiaya saldır</h4><p lang="en">A critic that starts cold checks every "done" with file-and-line evidence and defaults to refuted.</p><p lang="tr">Sıfırdan başlayan bir eleştirmen her "bitti"yi dosya-satır kanıtıyla kontrol eder; varsayılanı çürütmektir.</p></div>
-      <div class="step"><h4 lang="en">Write it down</h4><h4 lang="tr">Kayda geçir</h4><p lang="en">Results go into dated audit files. If it wasn't measured, it says "not measured".</p><p lang="tr">Sonuçlar tarihli denetim dosyalarına girer. Ölçülmediyse "ölçülmedi" yazar.</p></div>
+      <div class="step"><h4 lang="en">Plan</h4><h4 lang="tr">Planla</h4><p lang="en">Each project gets a small team of agents, each with one job.</p><p lang="tr">Her projeye, her birinin tek işi olan küçük bir ajan ekibi.</p></div>
+      <div class="step"><h4 lang="en">Build</h4><h4 lang="tr">Geliştir</h4><p lang="en">Agents write the code in Claude Code, connected to real tools such as Roblox Studio and MetaTrader 5.</p><p lang="tr">Ajanlar kodu Claude Code'da yazar; Roblox Studio ve MetaTrader 5 gibi gerçek araçlara bağlıdır.</p></div>
+      <div class="step"><h4 lang="en">Check</h4><h4 lang="tr">Kontrol et</h4><p lang="en">A critic agent reviews the work before it counts as done.</p><p lang="tr">Bir iş bitti sayılmadan önce bir eleştirmen ajan onu inceler.</p></div>
+      <div class="step"><h4 lang="en">Record</h4><h4 lang="tr">Kaydet</h4><p lang="en">Results are written down, so the next step starts from facts.</p><p lang="tr">Sonuçlar yazıya geçirilir; bir sonraki adım gerçeklerden başlar.</p></div>
     </div>
   </section>
 
   <!-- SKILLS -->
   <section id="skills">
-    <div class="eyebrow"><span lang="en">Tools I've used in real projects</span><span lang="tr">Gerçek projelerde kullandığım araçlar</span></div>
-    <h2 lang="en">Skills, by where they were used</h2>
-    <h2 lang="tr">Beceriler, kullanıldıkları yere göre</h2>
+    <div class="eyebrow"><span lang="en">Tools</span><span lang="tr">Araçlar</span></div>
+    <h2 lang="en">What I work with</h2>
+    <h2 lang="tr">Kullandıklarım</h2>
     <div class="skills">
-      <div class="skill"><h4>Claude Code &amp; agents</h4><p lang="en">Subagents, skills, hooks, settings, MCP servers at project/user scope — run as one system across projects.</p><p lang="tr">Alt-ajanlar, skill'ler, hook'lar, ayarlar, proje/kullanıcı kapsamında MCP sunucuları — projeler arası tek sistem olarak.</p></div>
-      <div class="skill"><h4>Roblox · Luau</h4><p lang="en">Rojo, Lune (tests &amp; simulation), Selene, StyLua, Studio MCP play-testing. Used in Reactor.</p><p lang="tr">Rojo, Lune (test ve simülasyon), Selene, StyLua, Studio MCP ile test. Reactor'da kullanıldı.</p></div>
-      <div class="skill"><h4>MetaTrader 5 · MQL5</h4><p lang="en">Two Expert Advisors on demo accounts (ReversalEA v2.10–2.14 and SignalEA), Strategy Tester backtests and optimisation.</p><p lang="tr">Demo hesaplarda iki Expert Advisor (ReversalEA v2.10–2.14 ve SignalEA), Strategy Tester backtest ve optimizasyonu.</p></div>
-      <div class="skill"><h4>Flutter · FastAPI</h4><p lang="en">Flutter/Dart app with an async FastAPI, PostgreSQL and PostGIS backend. Worked on in Splash.</p><p lang="tr">Async FastAPI, PostgreSQL ve PostGIS backend'li Flutter/Dart uygulaması. Splash'te üzerinde çalışıldı.</p></div>
-      <div class="skill"><h4>PowerShell · Git</h4><p lang="en">Hook and maintenance scripts, a trading-host deploy script; private GitHub repos as off-machine backup.</p><p lang="tr">Hook ve bakım betikleri, işlem makinesi kurulum betiği; makine dışı yedek olarak özel GitHub depoları.</p></div>
-      <div class="skill"><h4 lang="en">Languages</h4><h4 lang="tr">Diller</h4><p lang="en">Turkish (native) · English (C1, self-assessed).</p><p lang="tr">Türkçe (ana dil) · İngilizce (C1, kendi değerlendirmem).</p></div>
+      <div class="skill"><h4>Claude Code &amp; agents</h4><p lang="en">Subagents, skills, hooks and MCP servers, run as one system.</p><p lang="tr">Alt-ajanlar, skill'ler, hook'lar ve MCP sunucuları, tek sistem olarak.</p></div>
+      <div class="skill"><h4>Roblox · Luau</h4><p lang="en">Game systems, economy simulation, play-testing in Studio.</p><p lang="tr">Oyun sistemleri, ekonomi simülasyonu, Studio'da test.</p></div>
+      <div class="skill"><h4>MetaTrader 5 · MQL5</h4><p lang="en">Expert Advisors, backtests and risk rules.</p><p lang="tr">Expert Advisor'lar, backtest ve risk kuralları.</p></div>
+      <div class="skill"><h4>Flutter · FastAPI</h4><p lang="en">Mobile app with a Python backend.</p><p lang="tr">Python arka uçlu mobil uygulama.</p></div>
+      <div class="skill"><h4>Python · PowerShell · Git</h4><p lang="en">Tools that use LLM APIs, scripts, GitHub.</p><p lang="tr">LLM API'lerini kullanan araçlar, betikler, GitHub.</p></div>
+      <div class="skill"><h4 lang="en">Languages</h4><h4 lang="tr">Diller</h4><p lang="en">Turkish (native) · English (C1).</p><p lang="tr">Türkçe (ana dil) · İngilizce (C1).</p></div>
     </div>
   </section>
 
-  <!-- HONEST -->
+  <!-- GOOD TO KNOW -->
   <section>
     <div class="honest">
       <div>
-        <div class="eyebrow"><span lang="en">Read this before hiring me</span><span lang="tr">Beni işe almadan önce okuyun</span></div>
-        <h3 lang="en">What I won't claim</h3>
-        <h3 lang="tr">İddia etmeyeceklerim</h3>
+        <div class="eyebrow"><span lang="en">Good to know</span><span lang="tr">Bilmekte fayda var</span></div>
+        <h3 lang="en">Straight answers</h3>
+        <h3 lang="tr">Açık cevaplar</h3>
       </div>
       <ul lang="en">
-        <li>The code above was produced through Claude Code agents. I direct, review and verify it; I don't present it as hand-written.</li>
-        <li>Nothing has shipped to real users yet. The project repositories are private; I can walk you through them live.</li>
-        <li>I studied Computer Programming (associate degree) and left to build on my own. No degree.</li>
-        <li>I'd rather show you a measured 26% than an imagined 90%.</li>
+        <li>The code in these projects is produced through Claude Code agents. I direct and check it.</li>
+        <li>My project repositories are private; I'm happy to walk you through them live.</li>
+        <li>I studied Computer Programming (associate degree); not completed.</li>
       </ul>
       <ul lang="tr">
-        <li>Yukarıdaki kod Claude Code ajanlarıyla üretildi. Ben yönlendiriyor, inceliyor ve doğruluyorum; elle yazılmış gibi sunmuyorum.</li>
-        <li>Henüz gerçek kullanıcıya ulaşan bir ürün yok. Proje depoları özel; canlı olarak gösterebilirim.</li>
-        <li>Bilgisayar Programcılığı (ön lisans) okudum ve kendi işlerimi kurmak için bıraktım. Diplomam yok.</li>
-        <li>Hayali bir %90 yerine ölçülmüş bir %26 göstermeyi tercih ederim.</li>
+        <li>Bu projelerdeki kod Claude Code ajanlarıyla üretiliyor. Ben yönetiyor ve kontrol ediyorum.</li>
+        <li>Proje depolarım özel; canlı olarak göstermekten memnuniyet duyarım.</li>
+        <li>Bilgisayar Programcılığı (ön lisans) okudum; tamamlanmadı.</li>
       </ul>
     </div>
   </section>
@@ -414,8 +334,8 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
 <footer>
   <div class="wrap">
     <span>© 2026 Halil Kabalcı · kabalcı.com</span>
-    <span lang="en">Built with Claude Code. Numbers sourced from audit files.</span>
-    <span lang="tr">Claude Code ile yapıldı. Sayılar denetim dosyalarından.</span>
+    <span lang="en">Built with Claude Code.</span>
+    <span lang="tr">Claude Code ile yapıldı.</span>
   </div>
 </footer>
 
