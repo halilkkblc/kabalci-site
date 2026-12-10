@@ -1,4 +1,10 @@
-# kabalcı.com — deploy
+# halilkabalci.com — deploy
+
+**Since 2026-12-10 the site's domain is `halilkabalci.com`** (registered at Hostinger; DNS: four A records
+for `@` to 185.199.108-111.153 and `www` CNAME to `halilkkblc.github.io`). `kabalcı.com`
+(`xn--kabalc-u9a.com`, turkticaret.net) redirects to it from the separate repository `kabalci-redirect`.
+The notes below describe the original kabalcı.com setup.
+
 
 The site is one static file: `index.html` (inline CSS + JS, fonts from Google Fonts). No build step.
 
